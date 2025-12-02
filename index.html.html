@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Heart Login 💖</title>
+  <style>
+    body {
+      background: #ffddea;
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    input, button {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    button {
+      background: #ff4f84;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      background: #aaa;
+      cursor: not-allowed;
+    }
+
+    .question {
+      background: #fff0f7;
+      padding: 10px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .option {
+      margin-top: 6px;
+      text-align: left;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 8px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .green {
+      background: #c5ffcb !important;
+    }
+
+    .red {
+      background: #ffd1d1 !important;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Enter Username & Password to My Heart ❤️</h2>
+  <p style="color:#555;">Password hint: starts with L and ends with E</p>
+
+  <input id="username" placeholder="Your name...">
+  <input id="password" type="password" placeholder="Password...">
+
+  <!-- Auto music (muted, unmuted after click) -->
+  <audio id="song" src="khuda_jaane.mp3" autoplay loop muted></audio>
+
+  <button id="unlockBtn" onclick="unlockHeart()" disabled>Unlock & Continue</button>
+
+  <div id="quiz" style="display:none;">
+
+    <h2 style="margin-top:20px;">Answer these about me 💖</h2>
+
+    <div class="question">
+      <p><b>1. What do I like the most?</b></p>
+      <div class="option" data-q="0">Long talks</div>
+      <div class="option" data-q="0">Gaming</div>
+      <div class="option" data-q="0">Studying</div>
+      <div class="option" data-q="0">Sleeping</div>
+    </div>
+
+    <div class="question">
+      <p><b>2. What makes me soft instantly?</b></p>
+      <div class="option" data-q="1">Small gestures</div>
+      <div class="option" data-q="1">Food</div>
+      <div class="option" data-q="1">Money</div>
+      <div class="option" data-q="1">Movies</div>
+    </div>
+
+    <div class="question">
+      <p><b>3. My vibe with music?</b></p>
+      <div class=
